@@ -5,7 +5,8 @@ abstract class Shape {
 }
 
 class Circle implements Shape{
-  double radius = 12;
+  double radius;
+  Circle({required this.radius});
   @override
   area() {
 
@@ -13,6 +14,7 @@ print("Circle radius : $radius");
   }
 }
 void main(){
-  Shape shape =Circle();
+  Shape shape =Circle(radius: 12);
   shape.area();
 }
+
